@@ -1,0 +1,6 @@
+{
+  "name": "DAY SYSTEM",
+  "description": "Build Your Future — Offline-first personal operating system for education, heavy equipment & diesel technology, daily planning, fitness, library, habits, and analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
